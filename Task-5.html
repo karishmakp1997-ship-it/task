@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13Task Day-5</title>
+</head>
+
+<body>
+    <script>
+        //Task 1
+        function hello() {
+            console.log("Hello,World!");
+        }
+        hello();
+        //Task 2
+        function cube(num) {
+            return num * num * num;
+        }
+        console.log("cube of 5:", cube(5));
+        //Task 3
+        function evenorodd(num) {
+            return num % 2 === 0 ? "even" : "odd";
+        }
+        console.log("The number is", evenorodd(5));
+        //Task 4
+        function factorial(n) {
+            let fact = 1;
+            for (let i = 1; i <= n; i++) {
+                fact *= 1;
+            }
+            return fact;
+        }
+        console.log("factorial of 5:", factorial(5));
+        // Task 5
+        function sum(a, b) {
+            return a + b;
+        }
+        console.log("Sum of this number is:", sum(10, 4));
+        //Task 6
+        function largest(a, b, c) {
+            return math.max(a, b, c);
+        }
+        console.log("largest:", largest(12, 54, 7));
+
+        //Task 7
+        function isPalindrome(str) {
+            let reversed = str.split("").reverse().join("");
+            return str === reversed ? "Palindrome" : "Not Palindrome";
+        }
+        console.log("madam is", isPalindrome("madam"));
+
+        //Task 8
+        function toFahrenheit(celsius) {
+            return (celsius * 9 / 5) + 32;
+        }
+        console.log("25°C =", toFahrenheit(25), "°F");
+
+        //Task 9
+        function simpleInterest(p, r, t) {
+            return (p * r * t) / 100;
+        }
+        console.log("Simple Interest:", simpleInterest(1000, 5, 2));
+
+        //Task 10
+        function reverseArray(arr) {
+            return arr.reverse();
+        }
+        console.log("Reversed:", reverseArray([1, 2, 3, 4]));
+
+        //Task 11
+        function countVowels(str) {
+            let vowels = "aeiouAEIOU";
+            let count = 0;
+            for (let ch of str) {
+                if (vowels.includes(ch)) {
+                    count++;
+                }
+            }
+            return count;
+        }
+        console.log("Vowels in 'Karishma':", countVowels("Karishma"));
+
+        //Task 12
+        const doubleArray = arr => arr.map(num => num * 2);
+        console.log("Doubled:", doubleArray([1, 2, 3, 4]));
+
+        //Task 13
+        function processData(callback) {
+            console.log("Processing...");
+            callback();
+        }
+
+        function done() {
+            console.log("Callback function executed!");
+        }
+
+        processData(done);
+
+
+        //mini-2
+        let groceryList = [];
+
+        function addItem(item) {
+            groceryList.push(item);
+        }
+
+        function viewItems() {
+            console.log("Current Grocery List:");
+            console.log(groceryList);
+        }
+
+        addItem("Apples");
+        addItem("Milk");
+        addItem("Rice");
+        viewItems();
+
+    </script>
+</body>
+
+</html>
